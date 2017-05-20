@@ -7,5 +7,5 @@ This is the rebuilt version generated using the Angular CLI instead of the [Angu
 
 The project was originally started and maintained using the Walla Walla University CS Department GitLab, not GitHub. It was moved to GitHub because projects on those GitLab accounts are not accessible from outside the program. Many of the commits are missing from here because of the move, but this allows the code to be shared freely.
 
-This Wiki is to document the project in such a way that another team can come in and expand upon it without much difficulty.
+This Wiki is to document the project in such a way that another team can come in and expand upon it without much difficulty.  
 WORK IN PROGRESS. This message will be updated when the Wiki is completed.
