@@ -14,7 +14,7 @@ Each file is actually three files. A TypeScript file, a JavaScript file, and a J
   * [radar-chart.component.ts](https://github.com/Sydney-Randall/Intuitive-Visualization-Rebuild/wiki/Components#radar-chartcomponentts)
   * data-entry.ts
   * [student.ts](https://github.com/Sydney-Randall/Intuitive-Visualization-Rebuild/wiki/Classes#studentts)
-  * student.service.ts
+  * [student.service.ts](https://github.com/Sydney-Randall/Intuitive-Visualization-Rebuild/wiki/Classes#studentservicets)
   * [teacher.ts](https://github.com/Sydney-Randall/Intuitive-Visualization-Rebuild/wiki/Classes#teacherts)
   * [tests.ts ](https://github.com/Sydney-Randall/Intuitive-Visualization-Rebuild/wiki/Classes#teststs) 
 * assets - CSV files that store the data
