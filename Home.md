@@ -9,8 +9,17 @@ This is the rebuilt version generated using the Angular CLI instead of the [Angu
 The project was originally started and maintained using the Walla Walla University CS Department GitLab, not GitHub. It was moved to GitHub because projects on those GitLab accounts are not accessible from outside the program. Many of the commits are missing from here because of the move, but this allows the code to be shared freely.
 
 This Wiki is to document the project in such a way that another team can come in and expand upon it without much difficulty.  
+WORK IN PROGRESS. This message will be updated when the Wiki is completed.
 
 ## Pages
 [Source File Details](https://github.com/Sydney-Randall/Intuitive-Visualization-Rebuild/wiki/Source-File-Details)  
-A page that provides a quick glance at the files we created
-WORK IN PROGRESS. This message will be updated when the Wiki is completed.
+A page that provides a quick glance at the files we created, and links to pages that provide in-depth detail on each.
+
+[Classes](https://github.com/Sydney-Randall/Intuitive-Visualization-Rebuild/wiki/Classes)
+A page that details the classes for objects used in the application.
+
+[Components](https://github.com/Sydney-Randall/Intuitive-Visualization-Rebuild/wiki/Components)
+A page that details the components of the application.
+
+[CSV Files](https://github.com/Sydney-Randall/Intuitive-Visualization-Rebuild/wiki/CSV-Files)
+A page that details the CSV files contained in the assets folder.
