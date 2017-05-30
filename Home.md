@@ -12,7 +12,7 @@ This Wiki is to document the project in such a way that another team can come in
 WORK IN PROGRESS. This message will be updated when the Wiki is completed.
 
 ## Pages
-[Source File Details](https://github.com/Sydney-Randall/Intuitive-Visualization-Rebuild/wiki/Source-File-Details)  
+[Source File Overview](https://github.com/Sydney-Randall/Intuitive-Visualization-Rebuild/wiki/Source-File-Overview)  
 A page that provides a quick glance at the files we created, and links to pages that provide in-depth detail on each.
 
 [Classes](https://github.com/Sydney-Randall/Intuitive-Visualization-Rebuild/wiki/Classes)  
