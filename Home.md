@@ -3,6 +3,14 @@ Nolan Chinn & Sydney Randall
 Community service team project for College Place School District  
 Proof of Concept  
 
+## Table of Contents
+* [Overview](https://github.com/Sydney-Randall/Intuitive-Visualization-Rebuild/wiki#overview)  
+* [Pages](https://github.com/Sydney-Randall/Intuitive-Visualization-Rebuild/wiki#pages)  
+  * Source File Overview  
+  * Classes  
+  * Components  
+  * CSV Files  
+
 ## Overview
 This is the rebuilt version generated using the Angular CLI instead of the [Angular Quickstart source](https://github.com/angular/quickstart). This allows for more development options. Quickstart was originally used to start learning and using Angular quickly, as neither of us had used it before. The original based off of Quickstart can be found [here](https://github.com/Sydney-Randall/Intuitive-Visualization-of-Standardized-Test-Data).
 
