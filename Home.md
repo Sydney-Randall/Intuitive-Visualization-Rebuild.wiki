@@ -18,6 +18,9 @@ The project was originally started and maintained using the Walla Walla Universi
 
 This Wiki is to document the project in such a way that another team can come in and expand upon it without much difficulty.  
 
+## Installation Guide
+Installation guide here.
+
 ## Pages
 [Source File Overview](https://github.com/Sydney-Randall/Intuitive-Visualization-Rebuild/wiki/Source-File-Overview)  
 A page that provides a quick glance at the files we created, and links to pages that provide in-depth detail on each.
