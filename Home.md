@@ -5,6 +5,7 @@ Proof of Concept
 
 ## Table of Contents
 * [Overview](https://github.com/Sydney-Randall/Intuitive-Visualization-Rebuild/wiki#overview)  
+* [Installation Guide](https://github.com/Sydney-Randall/Intuitive-Visualization-Rebuild/wiki#installation-guide)
 * [Pages](https://github.com/Sydney-Randall/Intuitive-Visualization-Rebuild/wiki#pages)  
   * Source File Overview  
   * Classes  
