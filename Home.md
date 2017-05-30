@@ -15,11 +15,11 @@ WORK IN PROGRESS. This message will be updated when the Wiki is completed.
 [Source File Details](https://github.com/Sydney-Randall/Intuitive-Visualization-Rebuild/wiki/Source-File-Details)  
 A page that provides a quick glance at the files we created, and links to pages that provide in-depth detail on each.
 
-[Classes](https://github.com/Sydney-Randall/Intuitive-Visualization-Rebuild/wiki/Classes)
+[Classes](https://github.com/Sydney-Randall/Intuitive-Visualization-Rebuild/wiki/Classes)  
 A page that details the classes for objects used in the application.
 
-[Components](https://github.com/Sydney-Randall/Intuitive-Visualization-Rebuild/wiki/Components)
+[Components](https://github.com/Sydney-Randall/Intuitive-Visualization-Rebuild/wiki/Components)  
 A page that details the components of the application.
 
-[CSV Files](https://github.com/Sydney-Randall/Intuitive-Visualization-Rebuild/wiki/CSV-Files)
+[CSV Files](https://github.com/Sydney-Randall/Intuitive-Visualization-Rebuild/wiki/CSV-Files)  
 A page that details the CSV files contained in the assets folder.
