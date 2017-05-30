@@ -18,9 +18,9 @@ Each file is actually three files. A TypeScript file, a JavaScript file, and a J
   * [teacher.ts](https://github.com/Sydney-Randall/Intuitive-Visualization-Rebuild/wiki/Classes#teacherts)
   * [tests.ts ](https://github.com/Sydney-Randall/Intuitive-Visualization-Rebuild/wiki/Classes#teststs) 
 * assets - CSV files that store the data
-  * MathTest.csv
-  * MathTest2.csv
-  * StudentFields.csv
-  * StudentTestResults.csv
-  * TeacherField.csv
-  * TestData.csv
+  * [MathTest.csv](https://github.com/Sydney-Randall/Intuitive-Visualization-Rebuild/wiki/CSV-Files#mathtestcsv)
+  * [MathTest2.csv](https://github.com/Sydney-Randall/Intuitive-Visualization-Rebuild/wiki/CSV-Files#mathtest2csv)
+  * [StudentFields.csv](https://github.com/Sydney-Randall/Intuitive-Visualization-Rebuild/wiki/CSV-Files#studentfieldscsv)
+  * [StudentTestResults.csv](https://github.com/Sydney-Randall/Intuitive-Visualization-Rebuild/wiki/CSV-Files#studenttestresultscsv)
+  * [TeacherField.csv](https://github.com/Sydney-Randall/Intuitive-Visualization-Rebuild/wiki/CSV-Files#teacherfieldcsv)
+  * [TestData.csv](https://github.com/Sydney-Randall/Intuitive-Visualization-Rebuild/wiki/CSV-Files#testdatacsv)
