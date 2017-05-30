@@ -6,12 +6,12 @@ Each file is actually three files. A TypeScript file, a JavaScript file, and a J
 ## src
 * app - The main components of the project.   
   * app.module.ts
-  * app.component.ts
-  * teacher.component.ts
-  * student.component.ts
-  * graph.component.ts
-  * line-graph.component.ts
-  * radar-chart.component.ts
+  * [app.component.ts](https://github.com/Sydney-Randall/Intuitive-Visualization-Rebuild/wiki/Components#appcomponentts)
+  * [teacher.component.ts](https://github.com/Sydney-Randall/Intuitive-Visualization-Rebuild/wiki/Components#teachercomponentts)
+  * [student.component.ts](https://github.com/Sydney-Randall/Intuitive-Visualization-Rebuild/wiki/Components#studentcomponentts)
+  * [graph.component.ts](https://github.com/Sydney-Randall/Intuitive-Visualization-Rebuild/wiki/Components#graphcomponentts)
+  * [line-graph.component.ts](https://github.com/Sydney-Randall/Intuitive-Visualization-Rebuild/wiki/Components#line-graphcomponentts)
+  * [radar-chart.component.ts](https://github.com/Sydney-Randall/Intuitive-Visualization-Rebuild/wiki/Components#radar-chartcomponentts)
   * data-entry.ts
   * student.ts
   * student.service.ts
