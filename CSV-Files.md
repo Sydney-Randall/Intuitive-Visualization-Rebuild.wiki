@@ -1,21 +1,21 @@
 # CSV Files
 
-Data used in the application are stored in CSV files, originally created in Excel. The software College Place School District uses, Skyward, has a system that will export data into CSV files. Originally, we wanted to just hook into those files, or use a database as well. In order to get testing done, multiple files were created with the intent to not use them in the final project. However, due to FERPA issues, we were not allowed to touch the data from the software at all. These files were created as close to the files that would actually be used and the data we would have had. But they should not be used in a real-world application because they are not exactly the same.
+&emsp;Data used in the application are stored in CSV files, originally created in Excel. The software College Place School District uses, Skyward, has a system that will export data into CSV files. Originally, we wanted to just hook into those files, or use a database as well. In order to get testing done, multiple files were created with the intent to not use them in the final project. However, due to FERPA issues, we were not allowed to touch the data from the software at all. These files were created as close to the files that would actually be used and the data we would have had. But they should not be used in a real-world application because they are not exactly the same.
 
 ## MathTest.csv 
-This contains the data for the first two math test results created. Originally, only the "SBA" test was contained in this file, and then the second test from MathTest2 was added. This file was discarded in favor of the complete file StudentTestResults. We left it in to show how the data grew from our first ideas.
+&emsp;This contains the data for the first two math test results created. Originally, only the "SBA" test was contained in this file, and then the second test from MathTest2 was added. This file was discarded in favor of the complete file StudentTestResults. We left it in to show how the data grew from our first ideas.
 
 ## MathTest2.csv
-Originally, the first two math tests results were in different files. This CSV contains the second math test. The data is the same as the data for this test in MathTest and the base for the one in StudentTestResults (which contains some additional information). We left it in to show how the data grew from our first ideas.
+&emsp;Originally, the first two math tests results were in different files. This CSV contains the second math test. The data is the same as the data for this test in MathTest and the base for the one in StudentTestResults (which contains some additional information). We left it in to show how the data grew from our first ideas.
 
 ## StudentFields.csv
-Contains the data for the students.
+&emsp;Contains the data for the students.
 
 ## StudentTestResults.csv
-Contains the final test result data used in the application.
+&emsp;Contains the final test result data used in the application.
 
 ## TeacherField.csv
-Contains the data for the teachers.
+&emsp;This file contains the data for the teachers.
 
 ## TestData.csv
-A test CSV file that just has a school with a name and IDs attached. It was not used in the application, although it could have been used in the [app.component](https://github.com/Sydney-Randall/Intuitive-Visualization-Rebuild/wiki/Components#appcomponentts) as the title. The file would have to be parsed, data put into objects, and then used.
+&emsp;A test CSV file that just has a school with a name and IDs attached. It was not used in the application, although it could have been used in the [app.component](https://github.com/Sydney-Randall/Intuitive-Visualization-Rebuild/wiki/Components#appcomponentts) as the title. The file would have to be parsed, data put into objects, and then used.
