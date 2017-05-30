@@ -1,6 +1,8 @@
 # CSV Files
 
-&emsp;Data used in the application are stored in CSV files, originally created in Excel. The software College Place School District uses, Skyward, has a system that will export data into CSV files. Originally, we wanted to just hook into those files, or use a database as well. In order to get testing done, multiple files were created with the intent to not use them in the final project. However, due to FERPA issues, we were not allowed to touch the data from the software at all. These files were created as close to the files that would actually be used and the data we would have had. But they should not be used in a real-world application because they are not exactly the same.
+&emsp;Data used in the application are stored in CSV files, originally created in Excel. The software College Place School District uses, Skyward, has a system that will export data into CSV files. Originally, we wanted to just hook into those files, or use a database as well. In order to get testing done, multiple files were created with the intent to not use them in the final project.
+
+Due to FERPA issues, we were not allowed to touch the data from the software at all. These files were created as close to the files that would actually be used and the data we would have had. But they should not be used in a real-world application because they are not exactly the same.
 
 ## MathTest.csv 
 &emsp;This contains the data for the first two math test results created. Originally, only the "SBA" test was contained in this file, and then the second test from MathTest2 was added. This file was discarded in favor of the complete file StudentTestResults. We left it in to show how the data grew from our first ideas.
