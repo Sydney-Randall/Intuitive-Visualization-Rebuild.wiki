@@ -1,4 +1,4 @@
-# Intuitive Visualization of Student Test Data  
+# Intuitive Visualization of Standardized Test Data  
 Nolan Chinn & Sydney Randall  
 Community service team project for College Place School District  
 Proof of Concept  
