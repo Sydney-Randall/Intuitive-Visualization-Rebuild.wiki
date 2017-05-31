@@ -20,7 +20,8 @@ The project was originally started and maintained using the Walla Walla Universi
 This Wiki is to document the project in such a way that another team can come in and expand upon it without much difficulty.  
 
 ## Installation Guide
-Installation guide here.
+Install Angular CLI globally, clone/download project, install dependencies (npm install/npm install d3 ??)  
+Install process goes here.
 
 ## Pages
 [Source File Overview](https://github.com/Sydney-Randall/Intuitive-Visualization-Rebuild/wiki/Source-File-Overview)  
