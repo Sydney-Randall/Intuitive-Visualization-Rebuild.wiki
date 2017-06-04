@@ -22,5 +22,5 @@
   * [MathTest2.csv](https://github.com/Sydney-Randall/Intuitive-Visualization-Rebuild/wiki/CSV-Files#mathtest2csv)
   * [StudentFields.csv](https://github.com/Sydney-Randall/Intuitive-Visualization-Rebuild/wiki/CSV-Files#studentfieldscsv)
   * [StudentTestResults.csv](https://github.com/Sydney-Randall/Intuitive-Visualization-Rebuild/wiki/CSV-Files#studenttestresultscsv)
-  * [TeacherField.csv](https://github.com/Sydney-Randall/Intuitive-Visualization-Rebuild/wiki/CSV-Files#teacherfieldcsv)
+  * [TeacherFields.csv](https://github.com/Sydney-Randall/Intuitive-Visualization-Rebuild/wiki/CSV-Files#teacherfieldscsv)
   * [TestData.csv](https://github.com/Sydney-Randall/Intuitive-Visualization-Rebuild/wiki/CSV-Files#testdatacsv)
