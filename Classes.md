@@ -21,6 +21,8 @@ Function Overviews
 * levelToNumber(): Sets a variable to the actual number a level represents. When doing a comparison, using an actual number like this is more useful.
 
 ## student.service.ts
-&emsp;A simple class that provides methods to return students.  
+&emsp;A simple class that provides methods to return students. 
+
+Function Overviews 
 * getStudents() returns the entire array of STUDENTS.  
 * getStudent(id) returns a specific student based on the ID passed into it.
