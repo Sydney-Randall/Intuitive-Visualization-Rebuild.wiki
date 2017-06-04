@@ -14,13 +14,13 @@ Proof of Concept
   * CSV Files  
 
 ## Overview
-This is an application used to allow a simple viewing of student progress. The College Place School District wanted a better system to view student progress reflected by standardized test data. Ultimately, a tool that helps teachers identify at-risk students.
+&emsp;This is an application used to allow a simple viewing of student progress. The College Place School District wanted a better system to view student progress reflected by standardized test data. Ultimately, a tool that helps teachers identify at-risk students.
 
-This is the rebuilt version generated using the Angular CLI instead of the [Angular Quickstart source](https://github.com/angular/quickstart). This allows for more development options. Quickstart was originally used to start learning and using Angular quickly, as neither of us had used it before. The original based off of Quickstart can be found [here](https://github.com/Sydney-Randall/Intuitive-Visualization-of-Standardized-Test-Data).
+&emsp;This is the rebuilt version generated using the Angular CLI instead of the [Angular Quickstart source](https://github.com/angular/quickstart). This allows for more development options. Quickstart was originally used to start learning and using Angular quickly, as neither of us had used it before. The original based off of Quickstart can be found [here](https://github.com/Sydney-Randall/Intuitive-Visualization-of-Standardized-Test-Data).
 
-The project was originally started and maintained using the Walla Walla University CS Department GitLab, not GitHub. It was moved to GitHub because projects on those GitLab accounts are not accessible from outside the program. Many of the commits are missing from here because of the move, but this allows the code to be shared freely.
+&emsp;The project was originally started and maintained using the Walla Walla University CS Department GitLab, not GitHub. It was moved to GitHub because projects on those GitLab accounts are not accessible from outside the program. Many of the commits are missing from here because of the move, but this allows the code to be shared freely.
 
-This Wiki is to document the project in such a way that another team can come in and expand upon it without much difficulty.  
+&emsp;This Wiki is to document the project in such a way that another team can come in and expand upon it without much difficulty.  
 
 ## Installation Guide
 1. Setup the development environment
