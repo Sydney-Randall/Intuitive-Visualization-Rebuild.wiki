@@ -5,14 +5,40 @@
 ## app.component.ts
 &emsp;A simple shell that hosts the other components. Routes to the other components using the \<router-outlet\>. This displays the title "College Place High School" on all pages, this title is currently hard-coded in. In a real-world situation, the title would likely be requested from a database instead.
 
-## teacher.component.ts
-&emsp;What teacher.component is
+## teachers.component.ts
+&emsp;Displays a list of teachers upon startup. This is used to simulate a Google login page, what we actually wanted to use. Due to access restrictions, we couldn't use an actual login. In future use, this component could be used for administration use. Admins could see the list of teachers in that school and/or district and go from there.
+
+The main function of this component is to access the data in the CSV files. In a real application, obtaining the data could be done when authentication is verified when logging in. A slight delay in loading the page while reading in the data wouldn't be a huge issue when it's during login.
+
+Function Overviews
+* onSelectTeacher(): The function that handles actions taken when the user selects a teacher ("logs in"). It sets a selected teacher so that the specific IDs for that teacher are used, and then calls the function to read the student data. It then routes to student.component, passing the selected teacher ID as well which can be seen in the URL.
+* ngOnInit(): A [life-cycle hook](https://angular.io/docs/ts/latest/guide/lifecycle-hooks.html) called only once. It calls the functions to read in the teacher and test data.
+* getClassTests(): Gets the tests of a certain class into an array (ClassTESTS)
+* calculateSchoolAVG(): Calculate school average for each test.
+* calculateClassAVG(): Calculate class average for each test.
+
+The following functions are the CSV reading ones, ideally a database would have been used between the application and the files Skyward Skybuild exports. The one used is based on the one [here](http://blog.sodhanalibrary.com/2016/10/read-csv-data-using-angular-2.html), but would not be used for anything past a proof of concept. Slight modifications were made based on what we needed done.
+* readTeacherCsvData()/readStudentCsvData()/readTestCsvData()
+* extractTeacherData()/extractStudentData()/extractTestData()
+* handleError()  
 
 ## student.component.ts
-&emsp;What student.component is
+&emsp;Displays the list of students a teacher has in a class. There is currently only one class per teacher, but a teacher would have multiple classes in the real world. There are many different ways someone could do a display with multiple classes, but as a proof of concept none are visited due to time constraints. 
+
+This component is largely just to display the students. However, a feature we were not able to add that we wanted was the ability to display a graph on this page as well. It could be a line graph similar to the ones on the student's individual pages, displaying the class and school averages for tests. Changes were made during the overall design process to allow for this to happen, changing when the test data was accessed so that this component could also access that data. Putting in a graph was not done, however.
+
+Function Overviews
+* onSelectStudent(): The function that handles actions taken when the user selects a student. Similar to onSelectTeacher() from teacher.component. Sets a selected student, then calls the function getTestData(). Routes to graph.component, passing the selected student ID into the URL.
+* getStudents(): Calls the student.service function that returns the array of students.
+* ngOnInit(): A [life-cycle hook](https://angular.io/docs/ts/latest/guide/lifecycle-hooks.html) called only once. It calls getStudents().
+* getTestData(): Gets the individual student tests into an array (StudentTESTS)
 
 ## graph.component.ts
 &emsp;What graph.component is
+
+Function Overviews
+* sortTestBySubject(): Function to sort the tests by subject, same as function used to sort students by last name.
+* compareTestLevels(): Function that compares the level obtained on a test to the previous one and determines how they compare. It sets the compareText and compareColor based on the results. 
 
 ## line-graph.component.ts
 &emsp;What line-graph.component is
