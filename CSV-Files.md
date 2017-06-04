@@ -12,13 +12,15 @@
 
 ## StudentFields.csv
 &emsp;Contains the data for the students.  
-100 Students, each with their own SSID. All are part of the same grade, district, and school. DistrictID and SchoolID aren't used in the application, but could have been used. The ClassID links to the TeacherFields, each teacher has a single class and each student is part of one of the classes.
+100 students, each with their own SSID. All are part of the same grade, district, and school. DistrictID and SchoolID aren't used in the application, but could have been used. The ClassID links to the TeacherFields, each teacher has a single class and each student is part of one of the classes.
 
 ## StudentTestResults.csv
-&emsp;Contains the final test result data used in the application.
+&emsp;Contains the final test result data used in the application.  
+800 test results. Links to the SSID a student has. Each student has 6 "Smarter Balanced Assessment" tests and 2 "Measurements of Student Progress" tests. There are four math and four English tests each. Scores are completely made up, and are not related to the actual scores these tests give out. StudentLevel is the scale scores described [here](http://www.k12.wa.us/assessment/StateTesting/ScaleScores.aspx), however the scale score ranges were made up for these tests as well.
 
 ## TeacherFields.csv
-&emsp;This file contains the data for the teachers.
+&emsp;This file contains the data for the teachers.  
+4 teachers, each with their own TID. Each has their own class and classID, but only one each for the proof of concept. The ClassID links to the StudentFields. All part of the same district and school, same as the students.
 
 ## TestData.csv
 &emsp;A test CSV file that just has a school with a name and IDs attached. It was not used in the application, although it could have been used in the [app.component](https://github.com/Sydney-Randall/Intuitive-Visualization-Rebuild/wiki/Components#appcomponentts) as the title. The file would have to be parsed, data put into objects, and then used.
