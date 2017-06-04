@@ -8,6 +8,7 @@ Proof of Concept
 * [Installation Guide](https://github.com/Sydney-Randall/Intuitive-Visualization-Rebuild/wiki#installation-guide)
 * [Pages](https://github.com/Sydney-Randall/Intuitive-Visualization-Rebuild/wiki#pages)  
   * Source File Overview  
+  * AppModule
   * Classes  
   * Components  
   * CSV Files  
@@ -33,6 +34,9 @@ This Wiki is to document the project in such a way that another team can come in
 ## Pages
 [Source File Overview](https://github.com/Sydney-Randall/Intuitive-Visualization-Rebuild/wiki/Source-File-Overview)  
 A page that provides a quick glance at the files we created, and links to pages that provide in-depth detail on each.
+
+[AppModule](https://github.com/Sydney-Randall/Intuitive-Visualization-Rebuild/wiki/AppModule)  
+A page that explains the AppModule file.
 
 [Classes](https://github.com/Sydney-Randall/Intuitive-Visualization-Rebuild/wiki/Classes)  
 A page that details the classes for objects used in the application.
