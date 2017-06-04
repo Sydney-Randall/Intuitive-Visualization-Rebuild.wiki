@@ -7,7 +7,7 @@
 * app - The main components of the project.   
   * [app.module.ts](https://github.com/Sydney-Randall/Intuitive-Visualization-Rebuild/wiki/AppModule)
   * [app.component.ts](https://github.com/Sydney-Randall/Intuitive-Visualization-Rebuild/wiki/Components#appcomponentts)
-  * [teachers.component.ts](https://github.com/Sydney-Randall/Intuitive-Visualization-Rebuild/wiki/Components#teachercomponentts)
+  * [teachers.component.ts](https://github.com/Sydney-Randall/Intuitive-Visualization-Rebuild/wiki/Components#teacherscomponentts)
   * [student.component.ts](https://github.com/Sydney-Randall/Intuitive-Visualization-Rebuild/wiki/Components#studentcomponentts)
   * [graph.component.ts](https://github.com/Sydney-Randall/Intuitive-Visualization-Rebuild/wiki/Components#graphcomponentts)
   * [line-graph.component.ts](https://github.com/Sydney-Randall/Intuitive-Visualization-Rebuild/wiki/Components#line-graphcomponentts)
