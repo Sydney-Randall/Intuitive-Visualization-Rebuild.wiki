@@ -5,9 +5,9 @@
 &emsp;Each file is actually three files. A TypeScript file, a JavaScript file, and a JavaScript Source Map file. The TypeScript files are what we created, and then each one transcompiles to JavaScript. ".ts" refers to the TypeScript file, and we suggest looking at those instead of the JavaScript ones.
 ## src
 * app - The main components of the project.   
-  * app.module.ts
+  * [app.module.ts](https://github.com/Sydney-Randall/Intuitive-Visualization-Rebuild/wiki/AppModule)
   * [app.component.ts](https://github.com/Sydney-Randall/Intuitive-Visualization-Rebuild/wiki/Components#appcomponentts)
-  * [teacher.component.ts](https://github.com/Sydney-Randall/Intuitive-Visualization-Rebuild/wiki/Components#teachercomponentts)
+  * [teachers.component.ts](https://github.com/Sydney-Randall/Intuitive-Visualization-Rebuild/wiki/Components#teachercomponentts)
   * [student.component.ts](https://github.com/Sydney-Randall/Intuitive-Visualization-Rebuild/wiki/Components#studentcomponentts)
   * [graph.component.ts](https://github.com/Sydney-Randall/Intuitive-Visualization-Rebuild/wiki/Components#graphcomponentts)
   * [line-graph.component.ts](https://github.com/Sydney-Randall/Intuitive-Visualization-Rebuild/wiki/Components#line-graphcomponentts)
