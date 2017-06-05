@@ -13,6 +13,7 @@
   * [line-graph.component.ts](https://github.com/Sydney-Randall/Intuitive-Visualization-Rebuild/wiki/Components#line-graphcomponentts)
   * [radar-chart.component.ts](https://github.com/Sydney-Randall/Intuitive-Visualization-Rebuild/wiki/Components#radar-chartcomponentts)
   * data-entry.ts
+  * radar-data.ts
   * [student.ts](https://github.com/Sydney-Randall/Intuitive-Visualization-Rebuild/wiki/Classes#studentts)
   * [student.service.ts](https://github.com/Sydney-Randall/Intuitive-Visualization-Rebuild/wiki/Classes#studentservicets)
   * [teacher.ts](https://github.com/Sydney-Randall/Intuitive-Visualization-Rebuild/wiki/Classes#teacherts)
