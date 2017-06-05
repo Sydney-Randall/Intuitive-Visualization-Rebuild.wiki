@@ -41,7 +41,7 @@ Function Overviews
 * compareTestLevels(): Function that compares the level obtained on a test to the previous one and determines how they compare. It sets the compareText and compareColor based on the results. 
 
 ## line-graph.component.ts
-&emsp;What line-graph.component is
+&emsp;A component that draws a line graph based off of an array of tests passed to the component. The component receives a set of all the tests in a certain category (such as math or English) and draws lines corresponding to the individual student's performance over time, the individual's class's performance over time, and the individual's school's performance over time in the specified test category.
 
 Function Overviews
 * ngOnInit(): A [life-cycle hook](https://angular.io/docs/ts/latest/guide/lifecycle-hooks.html) called only once. It calls initSvg().
