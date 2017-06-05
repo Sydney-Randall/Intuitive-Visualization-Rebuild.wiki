@@ -54,7 +54,15 @@ Function Overviews
 * initAxis(): Initializes the horizontal and vertical axes. The horizontal axis' scale is determined by what dates the student's tests were taken.
 * drawAxis(): Draws the appropriate markings onto the image based upon the scales of the axes defined by the initAxis() function.
 * drawLine(): Draws lines for the student scores, the class averages, and the school averages based off of the data that is given to the component. 
-* resetGraph(): Erases all changes made to the graph, called after the data given to the graph is changed, allowing the graph to reflect what data it has been given.
+* resetGraph(): Erases the graph, called after the data given to the graph is changed, allowing the graph to reflect what data it has been given by being redrawn.
 
 ## radar-chart.component.ts
-&emsp;What radar-chart.component is
+&emsp;A component that draws a radar chart and a legend based off of an array of RadarData objects. It draws a polygon for each object passed to it. It shows the most recent performance for each test category for the individual student and either the individual's class's average or the individual's school's average.
+
+Function Overviews
+* ngAfterViewChecked(): A [life-cycle hook](https://angular.io/docs/ts/latest/guide/lifecycle-hooks.html) called when the data is changed and has finished being received. It calls initSvg(), fillLabels(), drawChart(), buildLegend(), and resetChart().
+* fillLabels(): Used to update the labels used by the legend, this needs to be called whenever the data is changed so that the legend will reflect what data is being displayed on the chart.
+* initSvg(): Initializes the image that the chart will be drawn in.
+* drawChart(): Draws the chart, giving it a "polygon" for each category passed to it. This also draws the labels on the chart and the "levels" showing how high each "point" is.
+* buildLegend(): Draws a legend that associates each "polygon" on the radar chart with its category.
+* resetChart(): Erases the chart and the legend. Called after the data is changed, allowing the radar chart and its legend to be redrawn using the data it is currently supplied with.
