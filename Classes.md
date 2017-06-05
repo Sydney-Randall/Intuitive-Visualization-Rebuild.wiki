@@ -2,6 +2,12 @@
 
 &emsp;Classes that are used specifically for objects. These hold both the variables a class has and functions it uses, as well as the declaration of various arrays needed.
 
+## data-entry.ts
+&emsp; A class that is used to construct the radar data class. Each data entry holds a test category and a corresponding percentage. This is used by the radar chart.
+
+## radar-data.ts
+$emsp; A class used to pass data from the graph component to the radar chart component. Part of this class is an array of data entry objects.
+
 ## student.ts
 &emsp;A class that holds student data. STUDENTS is an array that holds the students a teacher has.  
 Students have multiple variables, all obtained from the CSV file. May need to be modified further when using actual data, as some of the variables may need to be changed or more variables added.
