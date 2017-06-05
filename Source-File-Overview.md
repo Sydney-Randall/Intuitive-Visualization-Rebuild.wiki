@@ -12,8 +12,8 @@
   * [graph.component.ts](https://github.com/Sydney-Randall/Intuitive-Visualization-Rebuild/wiki/Components#graphcomponentts)
   * [line-graph.component.ts](https://github.com/Sydney-Randall/Intuitive-Visualization-Rebuild/wiki/Components#line-graphcomponentts)
   * [radar-chart.component.ts](https://github.com/Sydney-Randall/Intuitive-Visualization-Rebuild/wiki/Components#radar-chartcomponentts)
-  * data-entry.ts
-  * radar-data.ts
+  * [data-entry.ts](https://github.com/Sydney-Randall/Intuitive-Visualization-Rebuild/wiki/Classes#data-entry)
+  * [radar-data.ts](https://github.com/Sydney-Randall/Intuitive-Visualization-Rebuild/wiki/Classes#radar-data)
   * [student.ts](https://github.com/Sydney-Randall/Intuitive-Visualization-Rebuild/wiki/Classes#studentts)
   * [student.service.ts](https://github.com/Sydney-Randall/Intuitive-Visualization-Rebuild/wiki/Classes#studentservicets)
   * [teacher.ts](https://github.com/Sydney-Randall/Intuitive-Visualization-Rebuild/wiki/Classes#teacherts)
