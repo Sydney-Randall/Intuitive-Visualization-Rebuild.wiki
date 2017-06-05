@@ -23,7 +23,7 @@ Proof of Concept
 &emsp;This Wiki is to document the project in such a way that another team can come in and expand upon it without much difficulty.  
 
 ## Installation Guide
-Both of us used Windows machines to work on the project, and the installation is based on that. Unfortunately, neither of us have Macs and can test if the installation is the same on them. The overall outline of it should follow the same steps, but there may be slight differences.
+&emsp;Both of us used Windows machines to work on the project, and the installation is based on that. Unfortunately, neither of us have Macs and can test if the installation is the same on them. The overall outline of it should follow the same steps, but there may be slight differences.
 
 1. Setup the development environment
 * Install [Node.js®](https://nodejs.org/en/) (at least version 6.9.x) and [npm](https://www.npmjs.com/) (at least version 3.x.x) if you don't already have them. 
