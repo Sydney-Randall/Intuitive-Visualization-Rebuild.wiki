@@ -34,11 +34,15 @@ Function Overviews
 * getTestData(): Gets the individual student tests into an array (StudentTESTS)
 
 ## graph.component.ts
-&emsp;What graph.component is
+&emsp;A component that shows an individual student's standardized test data in a way that is simple and easy to read. This component is responsible for filtering the data that is fed into the line graph and the radar chart. It also acts as the page the radar chart, the line graph, and the student's testing trends are displayed on. The dropdowns present on the page allow the user to interact with the graphs/charts and select which data they would like present on each.
 
 Function Overviews
 * sortTestBySubject(): Function to sort the tests by subject, same as function used to sort students by last name.
 * compareTestLevels(): Function that compares the level obtained on a test to the previous one and determines how they compare. It sets the compareText and compareColor based on the results. 
+* ngOnInit(): A [life-cycle hook](https://angular.io/docs/ts/latest/guide/lifecycle-hooks.html) called only once. It calls sortTestBySubject(), compareTestLevels(), changeTests(), and changeRadarData().
+* changeTests(): Changes the selected tests being fed into the line graph to match up with whatever category is selected in the drop down near the line graph.
+* changeRadarData(): Changes the selected data being fed into the radar chart to match up with whatever category is selected in the drop down near the radar chart.
+* buildRadarData(): Packages the test data so that the radar chart component can read the correct values.
 
 ## line-graph.component.ts
 &emsp;A component that draws a line graph based off of an array of tests passed to the component. The component receives a set of all the tests in a certain category (such as math or English) and draws lines corresponding to the individual student's performance over time, the individual's class's performance over time, and the individual's school's performance over time in the specified test category.
