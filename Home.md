@@ -23,13 +23,18 @@ Proof of Concept
 &emsp;This Wiki is to document the project in such a way that another team can come in and expand upon it without much difficulty.  
 
 ## Installation Guide
+Both of us used Windows machines to work on the project, and the installation is based on that. Unfortunately, neither of us have Macs and can test if the installation is the same on them. The overall outline of it should follow the same steps, but there may be slight differences.
+
 1. Setup the development environment
 * Install [Node.js®](https://nodejs.org/en/) (at least version 6.9.x) and [npm](https://www.npmjs.com/) (at least version 3.x.x) if you don't already have them. 
   * If you have them, update if they are lower than those version numbers. Newer is fine, older will produce errors.
 * Install [Angular CLI](https://github.com/angular/angular-cli) globally.  
-    `npm install -g @angular/cli`
+`npm install -g @angular/cli`
 
 2. Clown or download the [Intuitive-Visualization-Rebuild project](https://github.com/Sydney-Randall/Intuitive-Visualization-Rebuild)
+
+3. Navigate to the folder the project is stored in using the command line and install dependencies  
+`npm install`
 
 ## Pages
 [Source File Overview](https://github.com/Sydney-Randall/Intuitive-Visualization-Rebuild/wiki/Source-File-Overview)  
