@@ -43,5 +43,18 @@ Function Overviews
 ## line-graph.component.ts
 &emsp;What line-graph.component is
 
+Function Overviews
+* ngOnInit(): A [life-cycle hook](https://angular.io/docs/ts/latest/guide/lifecycle-hooks.html) called only once. It calls initSvg().
+* ngAfterViewChecked(): A [life-cycle hook](https://angular.io/docs/ts/latest/guide/lifecycle-hooks.html) called when the data is changed and has finished being received. It calls resetGraph(), initAxis(), drawAxis(), and drawLine().
+* convertDate(Test): An accessor function that returns a JavaScript Date type equal to the date the test was taken.
+* convertPercent(Test): An accessor function that returns a number equal to the percentage the student scored on the test.
+* getClassAverage(Test): An accessor function that returns a number equal to the percentage the class averaged on the test.
+* getSchoolAverage(Test): An accessor function that returns a number equal to the percentage the school averaged on the test.
+* initSvg(): Initializes the blank image that the line graph is drawn in.
+* initAxis(): Initializes the horizontal and vertical axes. The horizontal axis' scale is determined by what dates the student's tests were taken.
+* drawAxis(): Draws the appropriate markings onto the image based upon the scales of the axes defined by the initAxis() function.
+* drawLine(): Draws lines for the student scores, the class averages, and the school averages based off of the data that is given to the component. 
+* resetGraph(): Erases all changes made to the graph, called after the data given to the graph is changed, allowing the graph to reflect what data it has been given.
+
 ## radar-chart.component.ts
 &emsp;What radar-chart.component is
