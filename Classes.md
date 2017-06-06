@@ -6,7 +6,7 @@
 &emsp; A class that is used to construct the radar data class. Each data entry holds a test category and a corresponding percentage. This is used by the radar chart.
 
 ## radar-data.ts
-$emsp; A class used to pass data from the graph component to the radar chart component. Part of this class is an array of data entry objects.
+$emsp;A class used to pass data from the graph component to the radar chart component. Part of this class is an array of data entry objects.
 
 ## student.ts
 &emsp;A class that holds student data. STUDENTS is an array that holds the students a teacher has.  
