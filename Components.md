@@ -17,7 +17,7 @@ Function Overviews
 * calculateSchoolAVG(): Calculate school average for each test.
 * calculateClassAVG(): Calculate class average for each test.
 
-&emsp;The following functions are the CSV reading ones, ideally a database would have been used between the application and the files Skyward Skybuild exports. The one used is based on the one [here](http://blog.sodhanalibrary.com/2016/10/read-csv-data-using-angular-2.html), but would not be used for anything past a proof of concept. Slight modifications were made based on what we needed done.
+&emsp;The following functions are the CSV reading ones, ideally a database would have been used between the application and the files Skyward Skybuild exports. The one used is based on the one [here](http://blog.sodhanalibrary.com/2016/10/read-csv-data-using-angular-2.html), but would not be used for anything past a proof of concept. Slight modifications were made based on what we needed done. The source code is licensed under [GPL-3.0](https://www.gnu.org/licenses/gpl-3.0.en.html)
 * readTeacherCsvData()/readStudentCsvData()/readTestCsvData()
 * extractTeacherData()/extractStudentData()/extractTestData()
 * handleError()  
